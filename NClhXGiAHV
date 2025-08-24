@@ -1,0 +1,15 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+chosen_color = random.choice(colors)
+print("Chosen color:", chosen_color)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+print("Shuffled numbers:", numbers)
+
+word = "hello"
+reversed_word = word[::-1]
+print("Reversed word:", reversed_word)
+```
